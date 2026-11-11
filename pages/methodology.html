@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Research, technical documentation, implementation tutorials and references behind the TRINETRA Smart Cyclone Detection System.">
+
+    <title>TRINETRA | Research & References</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/methodology.css">
+
+    <script src="../js/app.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="navbar">
+
+        <a href="../index.html" class="brand-logo">
+            <img src="../assets/images/trinetra-logo.png" alt="TRINETRA Logo">
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+           
+        </ul>
+
+       
+    </nav>
+</header>
+
+
+<main class="research-page">
+
+    <!-- HERO -->
+
+    <section class="research-hero">
+
+        <p class="eyebrow">KNOW THE SCIENCE BEHIND THE SYSTEM</p>
+
+        <h1>Research <span>&</span> References</h1>
+
+        <p>
+            The technical documentation, research material and
+            implementation resources that support the development
+            of the TRINETRA Smart Cyclone Detection System.
+        </p>
+
+        <div class="research-tags">
+            <span>Technical Documentation</span>
+            <span>Implementation Guides</span>
+            <span>Cyclone Research</span>
+        </div>
+
+    </section>
+
+
+    <!-- RESEARCH METHODOLOGY -->
+
+    <section class="research-section" id="research-methodology">
+
+        <div class="section-heading">
+            <p class="eyebrow">01 / PROJECT APPROACH</p>
+            <h2>Research Methodology</h2>
+            <p>
+                TRINETRA follows a sensor-based environmental monitoring
+                and risk-assessment approach. The proposed system combines
+                multiple weather parameters to identify potentially
+                hazardous conditions.
+            </p>
+        </div>
+
+        <div class="methodology-grid">
+
+            <article class="method-card">
+                <span>01</span>
+                <h3>Literature Study</h3>
+                <p>
+                    Study cyclone-warning practices, meteorological
+                    parameters, disaster-management resources and
+                    existing monitoring technologies.
+                </p>
+            </article>
+
+            <article class="method-card">
+                <span>02</span>
+                <h3>Component Selection</h3>
+                <p>
+                    Identify suitable sensors, processing hardware,
+                    communication modules and alert components based
+                    on their technical specifications.
+                </p>
+            </article>
+
+            <article class="method-card">
+                <span>03</span>
+                <h3>Data Collection</h3>
+                <p>
+                    Collect environmental readings such as wind speed,
+                    atmospheric pressure, temperature, humidity,
+                    rainfall and other available parameters.
+                </p>
+            </article>
+
+            <article class="method-card">
+                <span>04</span>
+                <h3>Data Processing</h3>
+                <p>
+                    Use the ESP32 as the central controller to read
+                    sensor values, process inputs and evaluate
+                    changing environmental conditions.
+                </p>
+            </article>
+
+            <article class="method-card">
+                <span>05</span>
+                <h3>Risk Assessment</h3>
+                <p>
+                    Compare selected readings with configured
+                    demonstration thresholds and classify the
+                    resulting risk level.
+                </p>
+            </article>
+
+            <article class="method-card">
+                <span>06</span>
+                <h3>Alert & Monitoring</h3>
+                <p>
+                    Communicate risk information through the proposed
+                    dashboard, GSM notifications, LEDs, display
+                    and local alarm system.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMPONENT DATASHEETS -->
+
+    <section class="research-section" id="datasheets">
+
+        <div class="section-heading">
+            <p class="eyebrow">02 / HARDWARE DOCUMENTATION</p>
+            <h2>Component Datasheets</h2>
+            <p>
+                Technical documents and manufacturer resources
+                used to understand component specifications,
+                electrical requirements and implementation.
+            </p>
+        </div>
+
+        <div class="reference-grid">
+
+            <article class="reference-card">
+                <span class="reference-category">Environmental Sensor</span>
+                <h3>BME280</h3>
+                <p>Pressure, temperature and humidity measurement.</p>
+                <a href="https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/bme280/"
+                   target="_blank" rel="noopener noreferrer">Bosch official documentation ↗</a>
+                <a href="https://learn.sparkfun.com/tutorials/sparkfun-bme280-breakout-hookup-guide/all"
+                   target="_blank" rel="noopener noreferrer">SparkFun hookup guide ↗</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="reference-category">Lightning Sensor</span>
+                <h3>AS3935</h3>
+                <p>Lightning detection and estimated storm-distance information.</p>
+                <a href="https://www.mouser.com/datasheet/2/588/AS3935_Datasheet_EN_v2-1219685.pdf"
+                   target="_blank" rel="noopener noreferrer">ams datasheet ↗</a>
+                <a href="https://learn.sparkfun.com/tutorials/sparkfun-lightning-detector-as3935-hookup-guide/all"
+                   target="_blank" rel="noopener noreferrer">SparkFun guide ↗</a>
+                <a href="https://esphome.io/components/sensor/as3935/"
+                   target="_blank" rel="noopener noreferrer">ESPHome integration ↗</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="reference-category">Water-Level Sensor</span>
+                <h3>JSN-SR04T</h3>
+                <p>Water-level distance measurement using ultrasonic sensing.</p>
+                <a href="https://components101.com/sensors/jsn-sr04t-waterproof-ultrasonic-sensor-pinout-datasheet"
+                   target="_blank" rel="noopener noreferrer">Components101 overview ↗</a>
+                <a href="https://www.makerguides.com/jsn-sr04t-arduino-tutorial/"
+                   target="_blank" rel="noopener noreferrer">MakerGuides tutorial ↗</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="reference-category">Air-Quality Sensor</span>
+                <h3>PMS5003</h3>
+                <p>Particulate-matter measurement for environmental monitoring.</p>
+                <a href="https://www.adafruit.com/product/3686"
+                   target="_blank" rel="noopener noreferrer">Adafruit documentation ↗</a>
+                <a href="https://www.plantower.com/"
+                   target="_blank" rel="noopener noreferrer">Plantower official website ↗</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="reference-category">GPS Module</span>
+                <h3>NEO-6M</h3>
+                <p>GPS positioning and location information.</p>
+                <a href="https://www.u-blox.com/en/product/neo-6-series"
+                   target="_blank" rel="noopener noreferrer">u-blox NEO-6 documentation ↗</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="reference-category">Real-Time Clock</span>
+                <h3>DS3231</h3>
+                <p>Timekeeping and timestamp support.</p>
+                <a href="https://www.analog.com/en/products/ds3231.html"
+                   target="_blank" rel="noopener noreferrer">Analog Devices product page ↗</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="reference-category">GSM Communication</span>
+                <h3>SIM800L</h3>
+                <p>Cellular communication for remote notifications.</p>
+                <a href="https://www.simcom.com/"
+                   target="_blank" rel="noopener noreferrer">SIMCom official website ↗</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="reference-category">Microcontroller</span>
+                <h3>ESP32 DevKit V1</h3>
+                <p>Processing, sensor interfacing and wireless connectivity.</p>
+                <a href="https://documentation.espressif.com/esp32_datasheet_en.html"
+                   target="_blank" rel="noopener noreferrer">Espressif datasheet ↗</a>
+                <a href="https://www.mischianti.org/"
+                   target="_blank" rel="noopener noreferrer">Mischianti technical guides ↗</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="reference-category">Servo Motor</span>
+                <h3>MG996R</h3>
+                <p>Servo motor reference included in the project research slide.</p>
+                <a href="https://towerpro.com.tw/"
+                   target="_blank" rel="noopener noreferrer">Tower Pro official website ↗</a>
+            </article>
+
+        </div>
+
+        <p class="research-note">
+            Note: Always check the exact module version and manufacturer
+            documentation before wiring. Some modules have different
+            voltage, current and signal-level requirements.
+        </p>
+
+    </section>
+
+
+    <!-- WIRING TUTORIALS -->
+
+    <section class="research-section" id="implementation">
+
+        <div class="section-heading">
+            <p class="eyebrow">03 / PRACTICAL IMPLEMENTATION</p>
+            <h2>Wiring & Implementation Tutorials</h2>
+            <p>
+                Learning resources used as guidance for connecting
+                modules, configuring the development environment
+                and implementing hardware communication.
+            </p>
+        </div>
+
+        <div class="reference-grid">
+
+            <article class="reference-card">
+                <span class="reference-category">ESP32 + BME280</span>
+                <h3>Arduino IDE Integration</h3>
+                <p>
+                    Tutorial covering ESP32 and BME280 connections,
+                    I2C communication and sensor readings.
+                </p>
+                <a href="https://randomnerdtutorials.com/esp32-bme280-arduino-ide-pressure-temperature-humidity/"
+                   target="_blank" rel="noopener noreferrer">Random Nerd Tutorials ↗</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="reference-category">GSM Communication</span>
+                <h3>SIM800L + Arduino</h3>
+                <p>
+                    Practical introduction to SIM800L wiring
+                    and cellular communication.
+                </p>
+                <a href="https://lastminuteengineers.com/sim800l-gsm-module-arduino-tutorial/"
+                   target="_blank" rel="noopener noreferrer">Last Minute Engineers ↗</a>
+                <a href="https://www.teachmemicro.com/"
+                   target="_blank" rel="noopener noreferrer">TeachMeMicro ↗</a>
+            </article>
+
+        </div>
+
+        <div class="important-note">
+            <h3>Important: SIM800L Power Requirements</h3>
+            <p>
+                The SIM800L can draw high current bursts during
+                network transmission. Its power supply must be
+                designed for those peaks. Do not power the module
+                directly from an ESP32 GPIO pin or assume the
+                ESP32 board's 5V output is sufficient.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- CYCLONE REFERENCES -->
+
+    <section class="research-section" id="cyclone-research">
+
+        <div class="section-heading">
+            <p class="eyebrow">04 / METEOROLOGICAL RESEARCH</p>
+            <h2>Cyclone Domain References</h2>
+            <p>
+                Official and educational resources for understanding
+                cyclone-warning practices, terminology and disaster
+                preparedness.
+            </p>
+        </div>
+
+        <div class="reference-list">
+
+            <article class="domain-reference">
+                <div>
+                    <span class="reference-category">Official Government Reference</span>
+                    <h3>Cyclone Warning in India: Standard Operating Procedure (2013)</h3>
+                    <p>
+                        India Meteorological Department reference
+                        concerning cyclone-warning procedures
+                        and communication practices.
+                    </p>
+                </div>
+                <a href="https://mausam.imd.gov.in/"
+                   target="_blank" rel="noopener noreferrer">IMD Website ↗</a>
+            </article>
+
+            <article class="domain-reference">
+                <div>
+                    <span class="reference-category">Meteorological Terminology</span>
+                    <h3>IMD Terminology on Cyclonic Disturbances</h3>
+                    <p>
+                        Reference terminology for understanding
+                        cyclonic disturbances and associated
+                        warning classifications.
+                    </p>
+                </div>
+                <a href="https://mausam.imd.gov.in/"
+                   target="_blank" rel="noopener noreferrer">IMD Website ↗</a>
+            </article>
+
+            <article class="domain-reference">
+                <div>
+                    <span class="reference-category">Historical Research</span>
+                    <h3>Cyclonic Disturbances over the North Indian Ocean (2009)</h3>
+                    <p>
+                        Background material on cyclonic disturbances
+                        over the North Indian Ocean and the role
+                        of the Regional Specialized Meteorological
+                        Centre in New Delhi.
+                    </p>
+                </div>
+                <a href="https://rsmcnewdelhi.imd.gov.in/"
+                   target="_blank" rel="noopener noreferrer">RSMC New Delhi ↗</a>
+            </article>
+
+            <article class="domain-reference">
+                <div>
+                    <span class="reference-category">Disaster Management</span>
+                    <h3>Disaster Management for Cyclones</h3>
+                    <p>
+                        Educational material covering cyclone-related
+                        hazards, preparedness and disaster management.
+                    </p>
+                </div>
+                <a href="https://inflibnet.ac.in/"
+                   target="_blank" rel="noopener noreferrer">INFLIBNET ↗</a>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- TESTING -->
+
+    <section class="research-section" id="testing">
+
+        <div class="section-heading">
+            <p class="eyebrow">05 / VALIDATION APPROACH</p>
+            <h2>Testing & Evaluation</h2>
+            <p>
+                The following are proposed evaluation areas for
+                checking the operation of the system. Actual
+                results should be added only after the tests
+                have been performed.
+            </p>
+        </div>
+
+        <div class="testing-grid">
+
+            <article class="test-card">
+                <h3>Sensor Readings</h3>
+                <p>
+                    Compare sensor readings with suitable reference
+                    instruments or known test conditions.
+                </p>
+            </article>
+
+            <article class="test-card">
+                <h3>Risk Classification</h3>
+                <p>
+                    Feed sample environmental values and check
+                    whether the configured risk categories
+                    are assigned correctly.
+                </p>
+            </article>
+
+            <article class="test-card">
+                <h3>Alert System</h3>
+                <p>
+                    Check LED indicators, buzzer, siren, display
+                    and GSM communication under controlled tests.
+                </p>
+            </article>
+
+            <article class="test-card">
+                <h3>Power Backup</h3>
+                <p>
+                    Evaluate battery operation, solar charging
+                    and power stability under the expected load.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="important-note">
+            <h3>Research & Prototype Limitation</h3>
+            <p>
+                TRINETRA is an academic environmental-monitoring
+                and cyclone-risk-assessment prototype. Sensor
+                readings and demonstration thresholds do not
+                constitute official meteorological forecasts
+                or cyclone warnings. Reliable operation would
+                require calibration, field testing, validation
+                and comparison with authorised meteorological data.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <section class="research-closing">
+        <p class="eyebrow">TRINETRA / DETECT. PREDICT. PROTECT.</p>
+        <h2>Research. Build. Evaluate. Improve.</h2>
+        <p>
+            Every reliable system begins with sound research
+            and continuous improvement.
+        </p>
+        <a href="hardware.html" class="btn-primary">
+            Explore Hardware →
+        </a>
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <a href="../index.html" class="footer-logo">
+                TRINETRA<span>.</span>
+            </a>
+
+            <p>
+                A smart environmental monitoring and cyclone
+                risk-assessment prototype.
+            </p>
+
+            <span class="footer-tagline">
+                DETECT. PREDICT. PROTECT.
+            </span>
+        </div>
+
+        <div class="footer-links">
+            <h4>EXPLORE</h4>
+            <a href="../index.html">Home</a>
+           
+
+    <div class="footer-disclaimer">
+        <strong>Disclaimer:</strong>
+        TRINETRA is an academic prototype. Its demonstration
+        risk classifications are not official cyclone warnings,
+        weather forecasts or emergency instructions. Always
+        follow advisories from authorised authorities.
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 TRINETRA. Academic Project.</p>
+        <p>Built with a vision for safer communities.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
