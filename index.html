@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Trinetra Smart Cyclone Detection and Weather Risk Assessment System.">
+
+    <title>TRINETRA | Smart Cyclone Detection System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+        <nav class="navbar">
+
+          
+<a href="index.html" class="brand-logo">
+    <img src="assets/images/trinetra-logo.png"
+         alt="TRINETRA Logo">
+</a>
+
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#risk-levels">Risk Simulator</a></li>
+                <li><a href="#hardware">Hardware</a></li>
+                <li><a href="pages/methodology.html">Methodology</a></li>
+            </ul>
+
+           
+
+        </nav>
+    </header>
+
+<main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    SMART WEATHER INTELLIGENCE SYSTEM
+                </p>
+
+                <h1>
+                    See the Storm.<br>
+                    <span>Before It Strikes.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Trinetra is a smart cyclone detection and risk
+                    assessment system that monitors atmospheric
+                    conditions, analyses weather parameters and
+                    helps identify potential weather threats.
+                </p>
+
+                <div class="hero-buttons">
+
+                     <a href="https://www.youtube.com/watch?v=iD-m5PPDnro"
+   class="nav-button"
+   target="_blank"
+   rel="noopener noreferrer">
+    Explore System
+</a>
+
+                    <a href="#about" class="btn-secondary">
+                        Discover Trinetra
+                    </a>
+
+                </div>
+
+                <div class="hero-caption">
+                    DETECT <span>•</span> PREDICT <span>•</span> PROTECT
+                </div>
+
+            
+<div class="hero-radar">
+    <div class="radar-sweep"></div>
+    <div class="radar-center"></div>
+   <div> <p class="radar-caption">
+                    TRINETRA WEATHER MONITORING
+                </p></div>
+</div>
+        </section>
+
+        <section class="about-section" id="about">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">INTRODUCING TRINETRA</p>
+
+                <h2>Technology That Watches Over Us.</h2>
+
+                <p>
+                    A hardware-based weather monitoring system
+                    designed to detect abnormal environmental
+                    conditions and provide timely risk alerts.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+                    <div class="feature-icon">01</div>
+                    <h3>Detect</h3>
+                    <p>
+                        Collect weather information through
+                        multiple environmental sensors.
+                    </p>
+                </article>
+
+
+                <article class="feature-card">
+                    <div class="feature-icon">02</div>
+                    <h3>Predict</h3>
+                    <p>
+                        Analyse sensor readings and identify
+                        abnormal weather patterns.
+                    </p>
+                </article>
+
+
+                <article class="feature-card">
+                    <div class="feature-icon">03</div>
+                    <h3>Protect</h3>
+                    <p>
+                        Classify risk levels and communicate
+                        warnings through alert mechanisms.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+<section class="workflow-section section-padding" id="workflow">
+
+    <div class="section-heading">
+        <span class="section-tag">SYSTEM WORKFLOW</span>
+        <h2>How <span>Trinetra Works.</span></h2>
+        <p>
+            From collecting environmental data to generating alerts,
+            every stage contributes to continuous weather monitoring.
+        </p>
+    </div>
+
+    <div class="workflow-container">
+
+        <div class="workflow-step">
+            <div class="workflow-number">01</div>
+            <div class="workflow-icon">🌡️</div>
+            <div class="workflow-content">
+                <span class="workflow-label">DATA COLLECTION</span>
+                <h3>Environmental Sensors</h3>
+                <p>
+                    Multiple sensors collect information such as
+                    wind speed, wind direction, atmospheric pressure,
+                    temperature, humidity, rainfall and water level.
+                </p>
+            </div>
+        </div>
+
+        <div class="workflow-connector">
+            <span>↓</span>
+        </div>
+
+        <div class="workflow-step">
+            <div class="workflow-number">02</div>
+            <div class="workflow-icon">🧠</div>
+            <div class="workflow-content">
+                <span class="workflow-label">DATA PROCESSING</span>
+                <h3>ESP32 Microcontroller</h3>
+                <p>
+                    The ESP32 receives sensor readings, processes
+                    the collected information and prepares the
+                    parameters for risk assessment.
+                </p>
+            </div>
+        </div>
+
+        <div class="workflow-connector">
+            <span>↓</span>
+        </div>
+
+        <div class="workflow-step">
+            <div class="workflow-number">03</div>
+            <div class="workflow-icon">📊</div>
+            <div class="workflow-content">
+                <span class="workflow-label">RISK ASSESSMENT</span>
+                <h3>Weather Risk Analysis</h3>
+                <p>
+                    The system evaluates the monitored parameters
+                    using its configured risk-assessment logic
+                    to identify changing environmental conditions.
+                </p>
+            </div>
+        </div>
+
+        <div class="workflow-connector">
+            <span>↓</span>
+        </div>
+
+        <div class="workflow-step">
+            <div class="workflow-number">04</div>
+            <div class="workflow-icon">⚠️</div>
+            <div class="workflow-content">
+                <span class="workflow-label">ALERT CLASSIFICATION</span>
+                <h3>Risk Level Generation</h3>
+                <p>
+                    Based on the assessment, the system displays
+                    one of four demonstration risk levels:
+                    Normal, Moderate, High or Severe.
+                </p>
+            </div>
+        </div>
+
+        <div class="workflow-connector">
+            <span>↓</span>
+        </div>
+
+        <div class="workflow-step">
+            <div class="workflow-number">05</div>
+            <div class="workflow-icon">📡</div>
+            <div class="workflow-content">
+                <span class="workflow-label">ALERT COMMUNICATION</span>
+                <h3>Local & Remote Notifications</h3>
+                <p>
+                    The system can provide local alerts through
+                    a buzzer, LEDs and LCD, while the GSM module
+                    supports SMS-based notifications.
+                </p>
+            </div>
+        </div>
+
+        <div class="workflow-connector">
+            <span>↓</span>
+        </div>
+
+        <div class="workflow-step">
+            <div class="workflow-number">06</div>
+            <div class="workflow-icon">🔄</div>
+            <div class="workflow-content">
+                <span class="workflow-label">CONTINUOUS OPERATION</span>
+                <h3>Monitoring & Preparedness</h3>
+                <p>
+                    Environmental conditions are monitored
+                    continuously so that changing readings can
+                    be assessed and appropriate preparedness
+                    measures can be considered.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="workflow-note">
+        <strong>Important:</strong>
+        Trinetra is a prototype weather-monitoring and risk-assessment
+        system. Its demonstration risk levels are not official cyclone
+        forecasts or government-issued warnings.
+    </div>
+
+</section>
+
+<section class="risk-levels section-padding" id="risk-levels">
+
+    <div class="section-heading">
+        <span class="section-tag">UNDERSTANDING THE SYSTEM</span>
+        <h2>Know Your <span>Risk Level.</span></h2>
+        <p>
+            Trinetra categorises environmental conditions into
+            four levels to help users understand changing weather risks.
+        </p>
+    </div>
+
+    <div class="risk-grid">
+
+        <div class="risk-card normal">
+            <div class="risk-card-top">
+                <span class="risk-dot"></span>
+                <span class="risk-number">LEVEL 01</span>
+            </div>
+            <h3>Normal</h3>
+            <p>
+                Environmental conditions are within the
+                expected range. Continue regular monitoring.
+            </p>
+            <span class="risk-status">LOW RISK</span>
+        </div>
+
+        <div class="risk-card moderate">
+            <div class="risk-card-top">
+                <span class="risk-dot"></span>
+                <span class="risk-number">LEVEL 02</span>
+            </div>
+            <h3>Moderate</h3>
+            <p>
+                Some weather parameters are changing.
+                Stay alert and monitor conditions regularly.
+            </p>
+            <span class="risk-status">MODERATE RISK</span>
+        </div>
+
+        <div class="risk-card high">
+            <div class="risk-card-top">
+                <span class="risk-dot"></span>
+                <span class="risk-number">LEVEL 03</span>
+            </div>
+            <h3>High</h3>
+            <p>
+                Multiple environmental indicators show
+                concerning changes. Prepare for possible threats.
+            </p>
+            <span class="risk-status">HIGH RISK</span>
+        </div>
+
+        <div class="risk-card severe">
+            <div class="risk-card-top">
+                <span class="risk-dot"></span>
+                <span class="risk-number">LEVEL 04</span>
+            </div>
+            <h3>Severe</h3>
+            <p>
+                Conditions indicate a significant potential
+                threat. Follow official weather advisories.
+            </p>
+            <span class="risk-status">SEVERE RISK</span>
+        </div>
+
+    </div>
+
+    <p class="risk-disclaimer">
+        Note: These are prototype risk categories generated by
+        Trinetra's demonstration model, not official cyclone warnings.
+    </p>
+
+</section>
+<!-- RISK SIMULATOR REDIRECT -->
+<section class="risk-simulator-cta">
+    <div class="risk-simulator-content">
+        <span class="section-tag">INTERACTIVE EXPERIENCE</span>
+        <h2>Curious about the current risk level?</h2>
+        <p>
+            Explore our interactive simulator. Adjust environmental
+            readings and see how different weather conditions influence
+            the estimated cyclone risk level.
+        </p>
+        <a href="pages/simulator.html" class="simulator-button">
+            Explore Risk Simulator →
+        </a>
+    </div>
+</section>
+<section class="hardware-section section-padding" id="hardware">
+
+    <div class="section-heading">
+        <span class="section-tag">THE TECHNOLOGY BEHIND TRINETRA</span>
+        <h2>Inside the <span>System.</span></h2>
+        <p>
+            A combination of environmental sensors, processing units
+            and communication modules works together to monitor
+            changing weather conditions.
+        </p>
+    </div>
+
+    <div class="hardware-grid">
+
+        <div class="hardware-card">
+            <div class="hardware-image">
+    <img src="assets/images/esp32.jpg"
+         alt="ESP32 DevKit V1 microcontroller">
+</div>
+            <span class="hardware-category">PROCESSING UNIT</span>
+            <h3>ESP32 DevKit V1</h3>
+            <p>
+                Acts as the central controller, collecting sensor
+                readings and processing environmental data.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+           <div class="hardware-image">
+    <img src="assets/images/bme280.jpg"
+         alt="BME280 WEATHER SENSOR">
+</div>
+            <span class="hardware-category">WEATHER SENSOR</span>
+            <h3>BME280</h3>
+            <p>
+                Measures atmospheric pressure, temperature
+                and relative humidity.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+            <div class="hardware-image">
+    <img src="assets/images/anemometer.jpg"
+         alt="Anemometer">
+</div>
+            <span class="hardware-category">WIND MONITORING</span>
+            <h3>Cup Anemometer</h3>
+            <p>
+                Measures wind speed to help identify
+                changes in wind conditions.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+            <div class="hardware-image">
+    <img src="assets/images/wind-vane.jpg"
+         alt="WIND VANE">
+</div>
+            <span class="hardware-category">WIND MONITORING</span>
+            <h3>Wind Vane</h3>
+            <p>
+                Identifies wind direction and helps monitor
+                changes in wind movement.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+           <div class="hardware-image">
+    <img src="assets/images/rain-gauge.jpg"
+         alt="RAIN GAUGE">
+</div>
+            <span class="hardware-category">RAIN MONITORING</span>
+            <h3>Tipping-Bucket Rain Gauge</h3>
+            <p>
+                Measures rainfall through a tipping mechanism
+                that records collected rain.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+            <div class="hardware-image">
+    <img src="assets/images/lightning-sensor.jpg"
+         alt="Lightning sensor">
+</div>
+            <span class="hardware-category">STORM DETECTION</span>
+            <h3>AS3935 Lightning Sensor</h3>
+            <p>
+                Detects lightning activity and estimates
+                the distance to nearby lightning events.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+            <div class="hardware-image"> <img src="assets/images/water-level.jpg" alt="JSN-SR04T sensor" class="hardware-image"></div>
+            <span class="hardware-category">WATER LEVEL</span>
+            <h3>JSN-SR04T</h3>
+            <p>
+                Ultrasonic sensor used to measure water
+                level and monitor rising water conditions.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+            <div class="hardware-image"> 
+                <img src="assets/images/pms5003.jpg" alt="PMS5003 sensor" class="hardware-image">
+            </div>
+            <span class="hardware-category">AIR QUALITY</span>
+            <h3>PMS5003</h3>
+            <p>
+                Measures particulate matter in the air
+                as an additional environmental parameter.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+            <div class="hardware-image"> 
+                <img src="assets/images/ds3231.jpg" alt="DS3231 RTC module" class="hardware-image">
+            </div>
+            <span class="hardware-category">LOCATION</span>
+            <h3>NEO-6M GPS</h3>
+            <p>
+                Provides geographical location coordinates
+                for the monitoring system.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+            <div class="hardware-image">
+                <img src="assets/images/sim800l.jpg" alt="SIM800L GSM module" class="hardware-image">
+            </div>
+            <span class="hardware-category">COMMUNICATION</span>
+            <h3>SIM800L GSM Module</h3>
+            <p>
+                Supports GSM communication and SMS-based
+                alert notifications.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+            <div class="hardware-image"> 
+<img src="assets/images/solar.jpg" alt="Solar panel and battery" class="hardware-image">
+            </div>
+            <span class="hardware-category">POWER SUPPLY</span>
+            <h3>Solar Panel & Battery</h3>
+            <p>
+                Provides a solar-powered energy source
+                with battery storage for the system.
+            </p>
+        </div>
+
+        <div class="hardware-card">
+            <div class="hardware-image"> 
+<img src="assets/images/lbs.jpg" alt="LCD and LED display,BUZZER" class="hardware-image">
+            </div>
+            <span class="hardware-category">ALERT SYSTEM</span>
+            <h3>Buzzer, LEDs & LCD</h3>
+            <p>
+                Provides local alerts and displays
+                important system information.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="hardware-footer">
+        <p>
+            Additional modules include the DS3231 Real-Time Clock
+            and a weatherproof enclosure for system operation.
+        </p>
+
+        <a href="pages/hardware.html" class="hardware-button">
+            Explore Hardware Details →
+        </a>
+    </div>
+
+</section>
+
+
+
+<section class="applications-section section-padding" id="applications">
+
+    <div class="section-heading">
+        <span class="section-tag">PURPOSE & PERFORMANCE</span>
+        <h2>Designed for <span>Preparedness.</span></h2>
+        <p>
+            Explore potential applications of the Trinetra monitoring
+            system, its proposed testing approach and its current limitations.
+        </p>
+    </div>
+
+    <!-- APPLICATIONS -->
+    <div class="subsection-heading">
+        <span class="section-tag">01 / APPLICATIONS</span>
+        <h3>Where Can Trinetra Be Useful?</h3>
+    </div>
+
+    <div class="application-grid">
+
+        <div class="application-card">
+            <div class="application-icon">🏘️</div>
+            <h4>Coastal Communities</h4>
+            <p>
+                Environmental monitoring can support awareness
+                of changing weather conditions in coastal areas.
+            </p>
+        </div>
+
+        <div class="application-card">
+            <div class="application-icon">🌊</div>
+            <h4>Flood-Prone Areas</h4>
+            <p>
+                Rainfall and water-level monitoring can help
+                identify changing local conditions.
+            </p>
+        </div>
+
+        <div class="application-card">
+            <div class="application-icon">🏫</div>
+            <h4>Educational Institutions</h4>
+            <p>
+                Demonstrates sensor integration, microcontroller
+                programming and environmental monitoring.
+            </p>
+        </div>
+
+        <div class="application-card">
+            <div class="application-icon">🌦️</div>
+            <h4>Weather Monitoring</h4>
+            <p>
+                Combines multiple environmental readings
+                for a broader picture of local conditions.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- TESTING -->
+    <div class="subsection-heading testing-heading">
+        <span class="section-tag">02 / PROPOSED TESTING</span>
+        <h3>How Can the Prototype Be Evaluated?</h3>
+        <p>
+            The following test cases can be used to check sensor
+            readings, processing and alert behaviour.
+        </p>
+    </div>
+
+    <div class="testing-table-wrapper">
+        <table class="testing-table">
+            <thead>
+                <tr>
+                    <th>TEST</th>
+                    <th>WHAT TO CHECK</th>
+                    <th>EXPECTED OBSERVATION</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>01</td>
+                    <td>Temperature & Humidity</td>
+                    <td>BME280 readings are received and displayed.</td>
+                </tr>
+
+                <tr>
+                    <td>02</td>
+                    <td>Atmospheric Pressure</td>
+                    <td>Pressure readings are recorded correctly.</td>
+                </tr>
+
+                <tr>
+                    <td>03</td>
+                    <td>Wind Monitoring</td>
+                    <td>Wind speed and direction readings are received.</td>
+                </tr>
+
+                <tr>
+                    <td>04</td>
+                    <td>Rainfall Measurement</td>
+                    <td>Rain gauge records tipping events.</td>
+                </tr>
+
+                <tr>
+                    <td>05</td>
+                    <td>Water-Level Measurement</td>
+                    <td>Ultrasonic distance readings respond to water-level changes.</td>
+                </tr>
+
+                <tr>
+                    <td>06</td>
+                    <td>Alert Communication</td>
+                    <td>Local indicators and GSM notification functions are checked.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="testing-disclaimer">
+        These are proposed evaluation scenarios. Actual test results
+        should be documented after performing the tests on the hardware.
+    </p>
+
+    <!-- LIMITATIONS -->
+    <div class="subsection-heading limitations-heading">
+        <span class="section-tag">03 / CURRENT LIMITATIONS</span>
+        <h3>Understanding the System's Scope</h3>
+    </div>
+
+    <div class="limitations-box">
+
+        <div class="limitation-item">
+            <span class="limitation-symbol">01</span>
+            <div>
+                <h4>Not an Official Forecast</h4>
+                <p>
+                    Trinetra's risk assessment does not replace
+                    meteorological agencies or official cyclone warnings.
+                </p>
+            </div>
+        </div>
+
+        <div class="limitation-item">
+            <span class="limitation-symbol">02</span>
+            <div>
+                <h4>Sensor Accuracy</h4>
+                <p>
+                    The quality of the assessment depends on sensor
+                    calibration, placement and reliable readings.
+                </p>
+            </div>
+        </div>
+
+        <div class="limitation-item">
+            <span class="limitation-symbol">03</span>
+            <div>
+                <h4>Communication Dependency</h4>
+                <p>
+                    Remote SMS notifications depend on GSM network
+                    availability and a functioning communication module.
+                </p>
+            </div>
+        </div>
+
+        <div class="limitation-item">
+            <span class="limitation-symbol">04</span>
+            <div>
+                <h4>Prototype Risk Model</h4>
+                <p>
+                    Risk categories and thresholds require further
+                    calibration and validation before real-world use.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="faq-section section-padding" id="faq">
+
+    <div class="section-heading">
+        <span class="section-tag">GOT QUESTIONS?</span>
+        <h2>Frequently Asked <span>Questions.</span></h2>
+        <p>
+            Learn more about Trinetra, its technology
+            and its approach to environmental monitoring.
+        </p>
+    </div>
+
+    <div class="faq-container">
+
+        <details class="faq-item">
+            <summary>What is the Trinetra project?</summary>
+            <p>
+                Trinetra is a smart cyclone detection and environmental
+                monitoring prototype that uses multiple sensors and
+                an ESP32 microcontroller to collect and assess
+                environmental data.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Which parameters does Trinetra monitor?</summary>
+            <p>
+                The hardware project includes monitoring of wind speed,
+                wind direction, atmospheric pressure, temperature,
+                humidity, rainfall, lightning activity, water level
+                and particulate matter.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>How does the system process the collected data?</summary>
+            <p>
+                Sensors provide environmental readings to the ESP32.
+                The controller processes the readings and applies
+                configured risk-assessment logic to generate
+                a demonstration risk category.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>What are the four risk levels?</summary>
+            <p>
+                The website simulator uses four categories:
+                Normal, Moderate, High and Severe. These categories
+                represent the output of a prototype demonstration model.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Can Trinetra send alerts without Wi-Fi?</summary>
+            <p>
+                The project includes a SIM800L GSM module for
+                SMS-based communication and local alert components
+                such as a buzzer and LEDs. Remote SMS delivery
+                depends on GSM network availability.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Does Trinetra predict the exact path of a cyclone?</summary>
+            <p>
+                No. The current prototype monitors environmental
+                parameters and assesses risk conditions. It does not
+                provide a scientifically validated cyclone track
+                or replace official meteorological forecasts.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Is the website simulator connected to the hardware?</summary>
+            <p>
+                The current website simulator is a browser-based
+                demonstration. It accepts manually entered values
+                and calculates a prototype risk level. It is not
+                currently connected to live hardware readings.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Who should use official cyclone warnings?</summary>
+            <p>
+                Everyone should follow official advisories and
+                instructions issued by the relevant meteorological
+                and disaster-management authorities.
+            </p>
+        </details>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <a href="index.html" class="footer-logo">
+                TRINETRA<span>.</span>
+            </a>
+
+            <p>
+                A smart environmental monitoring and cyclone
+                risk-assessment prototype.
+            </p>
+
+            <span class="footer-tagline">
+                DETECT. PREDICT. PROTECT.
+            </span>
+        </div>
+
+        <div class="footer-links">
+            <h4>EXPLORE</h4>
+            <a href="index.html">Home</a>
+            <a href="#risk-levels">Risk Levels</a>
+            <a href="#hardware">Hardware</a>
+            <a href="#workflow">How It Works</a>
+            <a href="#applications">Applications</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>PROJECT</h4>
+            <a href="pages/about.html">About Trinetra</a>
+            <a href="pages/hardware.html">Hardware Details</a>
+            <a href="pages/methodology.html">Methodology</a>
+            <a href="pages/simulator.html">Risk Simulator</a>
+            <a href="#faq">FAQs</a>
+        </div>
+
+    </div>
+
+    <div class="footer-disclaimer">
+        <strong>Disclaimer:</strong>
+        Trinetra is an academic prototype. Its demonstration
+        risk classifications are not official cyclone warnings,
+        weather forecasts or emergency instructions. Always
+        follow advisories from authorised authorities.
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 TRINETRA. Academic Project.</p>
+        <p>Built with a vision for safer communities.</p>
+    </div>
+
+</footer>
+
+</body>
+
+</html>
+

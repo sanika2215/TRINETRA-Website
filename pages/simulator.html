@@ -1,0 +1,654 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Risk Simulator | TRINETRA</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/simulator.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="sim-nav">
+        <a href="../index.html" class="sim-logo">TRINETRA<span>.</span></a>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../index.html#hardware">Hardware</a>
+            <a href="../index.html#workflow">How It Works</a>
+            <a href="simulator.html" class="active">Risk Simulator</a>
+        </nav>
+    </header>
+
+
+    <!-- PAGE INTRO -->
+    <main class="simulator-page">
+
+        <section class="simulator-intro">
+            <span class="section-tag">INTERACTIVE DEMONSTRATION</span>
+
+            <h1>Weather Risk <span>Simulator.</span></h1>
+
+            <p>
+                Enter environmental and sensor readings to explore
+                how the Trinetra prototype evaluates changing
+                weather conditions.
+            </p>
+
+            <div class="demo-indicator">
+                <span></span>
+                MANUAL INPUT MODE · DEMONSTRATION
+            </div>
+        </section>
+
+
+        <!-- PRESET SCENARIOS -->
+        <section class="preset-section">
+            <div class="preset-heading">
+                <h2>Try a Sample Scenario</h2>
+                <p>Choose a preset to automatically fill the input fields.</p>
+            </div>
+
+            <div class="preset-buttons">
+                <button type="button" class="preset-btn" data-preset="normal">
+                    Normal
+                </button>
+
+                <button type="button" class="preset-btn" data-preset="moderate">
+                    Moderate
+                </button>
+
+                <button type="button" class="preset-btn" data-preset="high">
+                    High
+                </button>
+
+                <button type="button" class="preset-btn" data-preset="severe">
+                    Severe
+                </button>
+            </div>
+        </section>
+
+
+        <!-- SIMULATOR FORM -->
+        <section class="simulator-layout">
+
+            <form id="riskForm" novalidate>
+
+                <!-- GROUP 1 -->
+                <div class="input-panel">
+
+                    <div class="panel-heading">
+                        <span class="panel-number">01</span>
+                        <div>
+                            <h2>Weather Parameters</h2>
+                            <p>Enter the current environmental readings.</p>
+                        </div>
+                    </div>
+
+                    <div class="input-grid">
+
+                        <div class="field-group">
+                            <label for="windSpeed">
+                                Wind Speed <span>*</span>
+                            </label>
+                            <div class="input-with-unit">
+                                <input type="number" id="windSpeed"
+                                    min="0" max="300" step="0.1"
+                                    placeholder="e.g. 45" required>
+                                <span>km/h</span>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="pressureDrop">
+                                Pressure Change in 3 Hours <span>*</span>
+                            </label>
+                            <div class="input-with-unit">
+                                <input type="number" id="pressureDrop"
+                                    min="-20" max="30" step="0.1"
+                                    placeholder="e.g. 1.5" required>
+                                <span>hPa</span>
+                            </div>
+                            <small>Enter pressure drop as a positive value; a negative value means pressure increased.</small>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="rainfall">
+                                Rainfall Intensity <span>*</span>
+                            </label>
+                            <div class="input-with-unit">
+                                <input type="number" id="rainfall"
+                                    min="0" max="500" step="0.1"
+                                    placeholder="e.g. 5" required>
+                                <span>mm/hour</span>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="waterRise">
+                                Water-Level Rise <span>*</span>
+                            </label>
+                            <div class="input-with-unit">
+                                <input type="number" id="waterRise"
+                                    min="0" max="500" step="0.1"
+                                    placeholder="e.g. 8" required>
+                                <span>cm/hour</span>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="lightning">
+                                Lightning Detections <span>*</span>
+                            </label>
+                            <div class="input-with-unit">
+                                <input type="number" id="lightning"
+                                    min="0" max="1000" step="1"
+                                    placeholder="e.g. 2" required>
+                                <span>/ 10 min</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- GROUP 2 -->
+                <div class="input-panel">
+
+                    <div class="panel-heading">
+                        <span class="panel-number">02</span>
+                        <div>
+                            <h2>Additional Sensor Readings</h2>
+                            <p>These values provide environmental context.</p>
+                        </div>
+                    </div>
+
+                    <div class="input-grid">
+
+                        <div class="field-group">
+                            <label for="temperature">
+                                Temperature <span>*</span>
+                            </label>
+                            <div class="input-with-unit">
+                                <input type="number" id="temperature"
+                                    min="-20" max="60" step="0.1"
+                                    placeholder="e.g. 30" required>
+                                <span>°C</span>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="humidity">
+                                Relative Humidity <span>*</span>
+                            </label>
+                            <div class="input-with-unit">
+                                <input type="number" id="humidity"
+                                    min="0" max="100" step="0.1"
+                                    placeholder="e.g. 75" required>
+                                <span>%</span>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="windDirection">
+                                Wind Direction <span>*</span>
+                            </label>
+                            <div class="input-with-unit">
+                                <input type="number" id="windDirection"
+                                    min="0" max="360" step="1"
+                                    placeholder="e.g. 180" required>
+                                <span>degrees</span>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="dust">
+                                Particulate Matter (PM2.5) <span>*</span>
+                            </label>
+                            <div class="input-with-unit">
+                                <input type="number" id="dust"
+                                    min="0" max="1000" step="0.1"
+                                    placeholder="e.g. 25" required>
+                                <span>µg/m³</span>
+                            </div>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="currentPressure">
+                                Current Atmospheric Pressure <span>*</span>
+                            </label>
+                            <div class="input-with-unit">
+                                <input type="number" id="currentPressure"
+                                    min="800" max="1100" step="0.1"
+                                    placeholder="e.g. 1008" required>
+                                <span>hPa</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div id="formError" class="form-error" role="alert"
+                    aria-live="polite"></div>
+
+                <div class="form-actions">
+                    <button type="submit" class="analyse-btn">
+                        Analyse Conditions <span>→</span>
+                    </button>
+
+                    <button type="reset" class="reset-btn">
+                        Reset Inputs
+                    </button>
+                </div>
+
+            </form>
+
+
+            <!-- RESULT PANEL -->
+            <aside class="result-panel" id="resultPanel">
+
+                <div class="result-heading">
+                    <span class="section-tag">ANALYSIS OUTPUT</span>
+                    <h2>Risk Assessment</h2>
+                </div>
+
+                <div class="empty-result" id="emptyResult">
+                    <div class="result-placeholder-icon">◉</div>
+                    <h3>Awaiting Input</h3>
+                    <p>
+                        Enter all ten parameters and select
+                        Analyse Conditions to generate a result.
+                    </p>
+                </div>
+
+                <div class="result-content" id="resultContent" hidden>
+
+                    <span class="result-label">DEMONSTRATION RISK LEVEL</span>
+
+                    <h3 id="riskLevel">Normal</h3>
+
+                    <div class="score-display">
+                        <strong id="riskScore">0</strong>
+                        <span>/ 100</span>
+                    </div>
+
+                    <div class="score-track">
+                        <div class="score-fill" id="scoreFill"></div>
+                    </div>
+
+                    <p id="riskDescription" class="risk-description"></p>
+
+                    <div class="result-observations">
+                        <h4>Parameter Observations</h4>
+                        <ul id="observationsList"></ul>
+                    </div>
+
+                    <div class="result-advice">
+                        <strong>Important</strong>
+                        <p id="riskAdvice"></p>
+                    </div>
+
+                </div>
+
+                <div class="result-footer">
+                    This is a prototype demonstration index,
+                    not an official cyclone forecast or warning.
+                </div>
+
+            </aside>
+
+        </section>
+        
+
+
+    </main>
+
+<!-- HISTORICAL CYCLONE DATABASE -->
+<section class="history-section" id="historical-cyclones">
+
+    <div class="history-heading">
+        <span class="section-tag">INDIAN CYCLONE ARCHIVE</span>
+        <h2>Learn From <span>History.</span></h2>
+        <p>
+            Explore documented Indian Ocean cyclones, their
+            development, peak intensity, landfall and weakening.
+            Compare historical observations with the Trinetra simulator.
+        </p>
+    </div>
+
+    <!-- CYCLONE 1: NISARGA -->
+    <article class="cyclone-card">
+<a href="../assets/images/cyclone-nisarg.png"
+   target="_blank"
+   class="cyclone-image-link">
+
+    <img
+        class="cyclone-photo"
+        src="../assets/images/cyclone-nisarg.png"
+        alt="Cyclone Nisarga satellite image">
+</a>
+        <div class="cyclone-card-header">
+            <div>
+                <span class="cyclone-basin">ARABIAN SEA · 2020</span>
+                <h3>Cyclone Nisarga</h3>
+                <p>Maharashtra · Landfall: 3 June 2020</p>
+            </div>
+            <span class="cyclone-category">SEVERE CYCLONIC STORM</span>
+        </div>
+
+        <div class="cyclone-stats">
+            <div>
+                <span>LANDfall WIND</span>
+                <strong>110–120</strong>
+                <small>km/h</small>
+            </div>
+            <div>
+                <span>LOWEST CENTRAL PRESSURE</span>
+                <strong>984</strong>
+                <small>hPa</small>
+            </div>
+            <div>
+                <span>LANDfall LOCATION</span>
+                <strong>Alibag</strong>
+                <small>Maharashtra coast</small>
+            </div>
+        </div>
+
+        <div class="cyclone-timeline">
+
+            <div class="timeline-stage">
+                <span class="stage-number">01</span>
+                <div>
+                    <span class="stage-label">BEFORE · DEVELOPMENT</span>
+                    <h4>Formation and Intensification</h4>
+                    <p>
+                        A low-pressure area formed over the southeast
+                        Arabian Sea and adjoining Lakshadweep region
+                        on 31 May 2020. It developed into a depression
+                        on 1 June and became Cyclone Nisarga on 2 June.
+                    </p>
+                    <small>31 May – 2 June 2020</small>
+                </div>
+            </div>
+
+            <div class="timeline-stage">
+                <span class="stage-number">02</span>
+                <div>
+                    <span class="stage-label">DURING · LANDfall</span>
+                    <h4>Severe Cyclonic Conditions</h4>
+                    <p>
+                        Nisarga crossed the Maharashtra coast near
+                        south of Alibag with maximum sustained winds
+                        of 110–120 km/h, gusting to 130 km/h.
+                        Its estimated lowest central pressure was
+                        984 hPa.
+                    </p>
+                    <small>3 June 2020 · 0700–0900 UTC</small>
+                </div>
+            </div>
+
+            <div class="timeline-stage">
+                <span class="stage-number">03</span>
+                <div>
+                    <span class="stage-label">AFTER · WEAKENING</span>
+                    <h4>System Moves Inland</h4>
+                    <p>
+                        After landfall, Nisarga weakened into a
+                        cyclonic storm, then a deep depression.
+                        By 4 June it had weakened into a well-marked
+                        low-pressure area over central Madhya Pradesh.
+                    </p>
+                    <small>3–4 June 2020</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="historical-note">
+            Historical observations from the IMD report.
+            Rainfall, lightning, PM2.5 and local water-level
+            readings are not supplied in this cyclone summary.
+        </div>
+
+        <a class="source-link"
+           href="https://mausam.imd.gov.in/imd_latest/contents/ar2020.pdf"
+           target="_blank" rel="noopener">
+            View IMD Annual Report 2020 →
+        </a>
+
+    </article>
+
+
+    <!-- CYCLONE 2: TAUKTAE -->
+    <article class="cyclone-card">
+<a href="../assets/images/cyclone-tauktae.jpg"
+   target="_blank"
+   class="cyclone-image-link">
+
+    <img
+        class="cyclone-photo"
+        src="../assets/images/cyclone-tauktae.jpg"
+        alt="Cyclone Tauktae satellite image">
+</a>
+        <div class="cyclone-card-header">
+            <div>
+                <span class="cyclone-basin">ARABIAN SEA · 2021</span>
+                <h3>Cyclone Tauktae</h3>
+                <p>Gujarat · Landfall: 17 May 2021</p>
+            </div>
+            <span class="cyclone-category">EXTREMELY SEVERE CYCLONIC STORM</span>
+        </div>
+
+        <div class="cyclone-stats">
+            <div>
+                <span>PEAK WIND</span>
+                <strong>100</strong>
+                <small>knots · approx. 185 km/h</small>
+            </div>
+            <div>
+                <span>LANDfall WIND</span>
+                <strong>160–170</strong>
+                <small>km/h · gusting to 185</small>
+            </div>
+            <div>
+                <span>LANDfall LOCATION</span>
+                <strong>Saurashtra</strong>
+                <small>Near northeast of Diu</small>
+            </div>
+        </div>
+
+        <div class="cyclone-timeline">
+
+            <div class="timeline-stage">
+                <span class="stage-number">01</span>
+                <div>
+                    <span class="stage-label">BEFORE · DEVELOPMENT</span>
+                    <h4>Low Pressure to Cyclonic Storm</h4>
+                    <p>
+                        A low-pressure area formed over the southeast
+                        Arabian Sea and adjoining Lakshadweep region
+                        on 13 May 2021. It became a depression on
+                        14 May and intensified into Cyclone Tauktae
+                        later that day.
+                    </p>
+                    <small>13–14 May 2021</small>
+                </div>
+            </div>
+
+            <div class="timeline-stage">
+                <span class="stage-number">02</span>
+                <div>
+                    <span class="stage-label">DURING · PEAK AND LANDfall</span>
+                    <h4>Extremely Severe Conditions</h4>
+                    <p>
+                        Tauktae reached a peak intensity of 100 knots
+                        over the eastcentral Arabian Sea. It crossed
+                        the Saurashtra coast near northeast of Diu
+                        with sustained winds of 160–170 km/h,
+                        gusting to 185 km/h.
+                    </p>
+                    <small>Peak: 17 May · Landfall: 17 May 2021</small>
+                </div>
+            </div>
+
+            <div class="timeline-stage">
+                <span class="stage-number">03</span>
+                <div>
+                    <span class="stage-label">AFTER · WEAKENING</span>
+                    <h4>Movement Inland</h4>
+                    <p>
+                        Moving north-northeastwards after landfall,
+                        Tauktae weakened into a well-marked
+                        low-pressure area over central Rajasthan.
+                    </p>
+                    <small>19 May 2021</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="historical-note">
+            Peak intensity and landfall observations are from IMD.
+            They represent storm estimates, not readings from a
+            single ground-level sensor.
+        </div>
+
+        <a class="source-link"
+           href="https://mausam.imd.gov.in/imd_latest/contents/ar2021.pdf"
+           target="_blank" rel="noopener">
+            View IMD Annual Report 2021 →
+        </a>
+
+    </article>
+
+
+    <!-- CYCLONE 3: AMPHAN -->
+    <article class="cyclone-card">
+<a href="../assets/images/cyclone-amphan.jpg"
+   target="_blank"
+   class="cyclone-image-link">
+
+    <img
+        class="cyclone-photo"
+        src="../assets/images/cyclone-amphan.jpg"
+        alt="Cyclone Amphan satellite image">
+</a>
+        <div class="cyclone-card-header">
+            <div>
+                <span class="cyclone-basin">BAY OF BENGAL · 2020</span>
+                <h3>Super Cyclone Amphan</h3>
+                <p>West Bengal–Bangladesh coast · 20 May 2020</p>
+            </div>
+            <span class="cyclone-category">SUPER CYCLONIC STORM</span>
+        </div>
+
+        <div class="cyclone-stats">
+            <div>
+                <span>PEAK WIND</span>
+                <strong>130</strong>
+                <small>knots · approx. 241 km/h</small>
+            </div>
+            <div>
+                <span>LOWEST CENTRAL PRESSURE</span>
+                <strong>920</strong>
+                <small>hPa</small>
+            </div>
+            <div>
+                <span>LANDfall REGION</span>
+                <strong>Sundarbans</strong>
+                <small>West Bengal–Bangladesh coast</small>
+            </div>
+        </div>
+
+        <div class="cyclone-timeline">
+
+            <div class="timeline-stage">
+                <span class="stage-number">01</span>
+                <div>
+                    <span class="stage-label">BEFORE · DEVELOPMENT</span>
+                    <h4>Formation over Bay of Bengal</h4>
+                    <p>
+                        Amphan formed over the southeast Bay of Bengal
+                        on 16 May 2020 and intensified rapidly over
+                        the following days.
+                    </p>
+                    <small>16–17 May 2020</small>
+                </div>
+            </div>
+
+            <div class="timeline-stage">
+                <span class="stage-number">02</span>
+                <div>
+                    <span class="stage-label">DURING · PEAK INTENSITY</span>
+                    <h4>Super Cyclonic Storm</h4>
+                    <p>
+                        Amphan reached an estimated maximum sustained
+                        wind speed of 130 knots and a lowest estimated
+                        central pressure of 920 hPa on 18 May 2020.
+                    </p>
+                    <small>18 May 2020 · Peak intensity</small>
+                </div>
+            </div>
+
+            <div class="timeline-stage">
+                <span class="stage-number">03</span>
+                <div>
+                    <span class="stage-label">AFTER · LANDfall AND WEAKENING</span>
+                    <h4>Crossing the Coastal Region</h4>
+                    <p>
+                        Amphan crossed the West Bengal–Bangladesh
+                        coast through the Sundarbans region on
+                        20 May as a very severe cyclonic storm.
+                        It weakened rapidly after landfall.
+                    </p>
+                    <small>20–21 May 2020</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="historical-note">
+            The 920 hPa and 130-knot values refer to the storm's
+            estimated peak intensity on 18 May, not its landfall
+            measurements.
+        </div>
+
+        <a class="source-link"
+           href="https://mausam.imd.gov.in/imd_latest/contents/ar2020.pdf"
+           target="_blank" rel="noopener">
+            View IMD Annual Report 2020 →
+        </a>
+
+    </article>
+
+
+    <div class="database-disclaimer">
+        <strong>Data integrity:</strong>
+        Historical cyclone intensity and central-pressure values
+        are based on IMD reports. These are not interchangeable
+        with local weather-station measurements. Parameters not
+        documented in the cited reports are intentionally omitted.
+        Historical data is provided for education and comparison,
+        not as a forecasting or warning service.
+    </div>
+
+</section>
+
+
+    <footer class="sim-footer">
+        <p>© 2026 TRINETRA · Academic Project</p>
+        <a href="../index.html">Back to Homepage ↑</a>
+    </footer>
+
+
+    <script src="../js/simulator.js"></script>
+
+</body>
+</html>
