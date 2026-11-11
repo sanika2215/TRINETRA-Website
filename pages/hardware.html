@@ -1,0 +1,956 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware Architecture | TRINETRA</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/hardware.css">
+</head>
+
+<body>
+
+<header class="hardware-header">
+    <a href="../index.html" class="hardware-logo">
+        <img src="../assets/images/trinetra-logo.png" alt="TRINETRA">
+    </a>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#sensors">Sensors</a>
+        <a href="#processor">Processor</a>
+        <a href="#communication">Communication</a>
+        <a href="#power">Power</a>
+        <a href="#alerts">Alerts</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hardware-hero">
+    <span class="section-tag">INSIDE THE TECHNOLOGY</span>
+
+    <h1>The Hardware Behind <span>TRINETRA.</span></h1>
+
+    <p>
+        Discover the electronic components, sensing technologies
+        and supporting systems that make up the TRINETRA Smart
+        Cyclone Detection System.
+    </p>
+
+    <a href="#architecture" class="hardware-button">
+        Explore the Technology ↓
+    </a>
+</section>
+
+
+<!-- ARCHITECTURE -->
+<section class="hardware-section" id="architecture">
+
+    <div class="section-heading">
+        <span class="section-tag">SYSTEM OVERVIEW</span>
+        <h2>Hardware <span>Architecture.</span></h2>
+        <p>
+            TRINETRA combines environmental sensors, a central
+            processing unit, communication modules, a power system
+            and local alert devices.
+        </p>
+    </div>
+
+    <div class="architecture-flow">
+
+        <div class="architecture-box">
+            <span>01 — INPUT</span>
+            <h3>Environmental Sensors</h3>
+            <p>Wind, pressure, temperature, humidity, rainfall,
+               lightning and water-level readings.</p>
+        </div>
+
+        <div class="architecture-arrow">↓</div>
+
+        <div class="architecture-box">
+            <span>02 — PROCESSING</span>
+            <h3>ESP32 DevKit</h3>
+            <p>Collects sensor readings and processes environmental data.</p>
+        </div>
+
+        <div class="architecture-arrow">↓</div>
+
+        <div class="architecture-box">
+            <span>03 — COMMUNICATION</span>
+            <h3>Wi-Fi / GSM</h3>
+            <p>Supports transmission of information to a connected dashboard.</p>
+        </div>
+
+        <div class="architecture-arrow">↓</div>
+
+        <div class="architecture-box">
+            <span>04 — OUTPUT</span>
+            <h3>Alert & Display System</h3>
+            <p>Provides visual and audible local indications.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SENSORS -->
+<section class="hardware-section" id="sensors">
+
+    <div class="section-heading">
+        <span class="section-tag">01 — DATA COLLECTION</span>
+        <h2>Environmental <span>Sensors.</span></h2>
+        <p>
+            Sensors are responsible for observing environmental
+            parameters. Their readings provide the information
+            required for monitoring changing weather conditions.
+        </p>
+    </div>
+
+    <div class="component-grid">
+
+        <!-- BME280 -->
+        <article class="component-card">
+            <img src="../assets/images/bme280.jpg" alt="BME280 sensor">
+
+            <span class="component-label">ATMOSPHERIC MONITORING</span>
+            <h3>BME280 Sensor</h3>
+            <p>Measures atmospheric pressure, temperature and relative humidity.</p>
+
+            <details>
+                <summary>Know More</summary>
+                <div class="component-explanation">
+                    <h4>What is it?</h4>
+                    <p>
+                        BME280 is a digital environmental sensor
+                        capable of measuring atmospheric pressure,
+                        temperature and relative humidity.
+                    </p>
+
+                    <h4>Why is it used in TRINETRA?</h4>
+                    <p>
+                        Changes in atmospheric pressure can provide
+                        useful information about changing weather
+                        conditions. Temperature and humidity add
+                        further environmental context.
+                    </p>
+
+                    <h4>How does it work?</h4>
+                    <p>
+                        Its internal sensing elements detect changes
+                        in pressure, temperature and humidity.
+                        Measurements are communicated digitally
+                        to the ESP32 using I²C or SPI.
+                    </p>
+
+                    <h4>Role in the system</h4>
+                    <p>
+                        Supplies three important environmental
+                        measurements through a single sensor module.
+                    </p>
+                </div>
+            </details>
+        </article>
+
+
+        <!-- ANEMOMETER -->
+        <article class="component-card">
+            <img src="../assets/images/anemometer.jpg" alt="Anemometer">
+
+            <span class="component-label">WIND MONITORING</span>
+            <h3>Anemometer</h3>
+            <p>Measures wind speed using rotating cups.</p>
+
+            <details>
+                <summary>Know More</summary>
+                <div class="component-explanation">
+                    <h4>What is it?</h4>
+                    <p>
+                        An anemometer is an instrument used to
+                        measure the speed of wind.
+                    </p>
+
+                    <h4>Why is it used in TRINETRA?</h4>
+                    <p>
+                        Wind speed is an important parameter for
+                        monitoring severe storms and cyclone-related
+                        weather conditions.
+                    </p>
+
+                    <h4>How does it work?</h4>
+                    <p>
+                        Wind rotates the cups of the anemometer.
+                        The rotation produces electrical pulses or
+                        signals. The ESP32 interprets these signals
+                        to estimate wind speed after calibration.
+                    </p>
+
+                    <h4>Role in the system</h4>
+                    <p>
+                        Provides wind-speed readings for continuous
+                        environmental monitoring.
+                    </p>
+                </div>
+            </details>
+        </article>
+
+
+        <!-- WIND VANE -->
+        <article class="component-card">
+            <img src="../assets/images/wind-vane.jpg" alt="Wind vane">
+
+            <span class="component-label">WIND DIRECTION</span>
+            <h3>Wind Vane</h3>
+            <span class="component-status">OPTIONAL</span>
+            <p>Indicates the direction from which the wind is blowing.</p>
+
+            <details>
+                <summary>Know More</summary>
+                <div class="component-explanation">
+                    <h4>What is it?</h4>
+                    <p>
+                        A wind vane is an instrument used to
+                        determine wind direction.
+                    </p>
+
+                    <h4>Why is it used in TRINETRA?</h4>
+                    <p>
+                        Wind direction provides additional information
+                        about changing wind patterns around the
+                        monitoring location.
+                    </p>
+
+                    <h4>How does it work?</h4>
+                    <p>
+                        The vane rotates and aligns itself with the
+                        wind. Its position is converted into an
+                        electrical signal that can be read by
+                        the ESP32.
+                    </p>
+
+                    <h4>Role in the system</h4>
+                    <p>
+                        Adds directional information to the collected
+                        weather data. It is optional in the Alpha
+                        hardware list.
+                    </p>
+                </div>
+            </details>
+        </article>
+
+
+        <!-- RAIN GAUGE -->
+        <article class="component-card">
+            <img src="../assets/images/rain-gauge.jpg" alt="Rain gauge">
+
+            <span class="component-label">RAINFALL MONITORING</span>
+            <h3>Tipping-Bucket Rain Gauge</h3>
+            <p>Measures rainfall and helps estimate rainfall intensity.</p>
+
+            <details>
+                <summary>Know More</summary>
+                <div class="component-explanation">
+                    <h4>What is it?</h4>
+                    <p>
+                        A tipping-bucket rain gauge is a rainfall
+                        measurement instrument that records collected
+                        rainwater through repeated bucket movements.
+                    </p>
+
+                    <h4>Why is it used in TRINETRA?</h4>
+                    <p>
+                        Heavy rainfall is an important condition to
+                        monitor during severe storms and cyclone events.
+                    </p>
+
+                    <h4>How does it work?</h4>
+                    <p>
+                        Rainwater enters a small collector and fills
+                        a tipping bucket. Once a preset quantity is
+                        collected, the bucket tips and produces a
+                        pulse. Counting the pulses helps estimate
+                        rainfall over time.
+                    </p>
+
+                    <h4>Role in the system</h4>
+                    <p>
+                        Provides rainfall readings that can be used
+                        to calculate rainfall intensity.
+                    </p>
+                </div>
+            </details>
+        </article>
+
+
+        <!-- LIGHTNING -->
+        <article class="component-card">
+            <img src="../assets/images/lightning-sensor.jpg" alt="AS3935 lightning sensor">
+
+            <span class="component-label">STORM ACTIVITY</span>
+            <h3>AS3935 Lightning Sensor</h3>
+            <p>Detects electromagnetic signals associated with lightning.</p>
+
+            <details>
+                <summary>Know More</summary>
+                <div class="component-explanation">
+                    <h4>What is it?</h4>
+                    <p>
+                        AS3935 is a lightning detection sensor
+                        designed to detect and estimate the distance
+                        of nearby lightning activity.
+                    </p>
+
+                    <h4>Why is it used in TRINETRA?</h4>
+                    <p>
+                        Lightning activity provides supplementary
+                        information about nearby thunderstorms
+                        and storm conditions.
+                    </p>
+
+                    <h4>How does it work?</h4>
+                    <p>
+                        The sensor detects electromagnetic disturbances
+                        produced by lightning discharges and processes
+                        signals to identify possible lightning events.
+                    </p>
+
+                    <h4>Role in the system</h4>
+                    <p>
+                        Adds a storm-activity indicator to the
+                        environmental monitoring system. Lightning
+                        detection alone does not confirm a cyclone.
+                    </p>
+                </div>
+            </details>
+        </article>
+
+
+        <!-- WATER LEVEL -->
+        <article class="component-card">
+            <img src="../assets/images/water-level.jpg" alt="Ultrasonic water level sensor">
+
+            <span class="component-label">WATER LEVEL MONITORING</span>
+            <h3>Ultrasonic Sensor</h3>
+            <p>Measures distance between the sensor and the water surface.</p>
+
+            <details>
+                <summary>Know More</summary>
+                <div class="component-explanation">
+                    <h4>What is it?</h4>
+                    <p>
+                        An ultrasonic sensor measures distance
+                        without physically touching the target.
+                    </p>
+
+                    <h4>Why is it used in TRINETRA?</h4>
+                    <p>
+                        Monitoring changes in water level can provide
+                        supplementary information about possible
+                        local flooding and rising water levels.
+                    </p>
+
+                    <h4>How does it work?</h4>
+                    <p>
+                        It sends an ultrasonic pulse towards the
+                        water surface and measures the time taken
+                        for the echo to return. Distance is calculated
+                        using the speed of sound.
+                    </p>
+
+                    <h4>Role in the system</h4>
+                    <p>
+                        Repeated distance measurements can be used
+                        to estimate water-level changes over time.
+                        The Alpha list recommends an outdoor
+                        waterproof option such as JSN-SR04T.
+                    </p>
+                </div>
+            </details>
+        </article>
+
+
+        <!-- DUST SENSOR -->
+        <article class="component-card">
+            <img src="../assets/images/pms5003.jpg" alt="PMS5003 dust sensor">
+
+            <span class="component-label">AIR QUALITY MONITORING</span>
+            <h3>PMS5003 Dust Sensor</h3>
+            <p>Measures airborne particulate matter.</p>
+
+            <details>
+                <summary>Know More</summary>
+                <div class="component-explanation">
+                    <h4>What is it?</h4>
+                    <p>
+                        PMS5003 is an optical particulate matter
+                        sensor that measures airborne particles
+                        such as PM1.0, PM2.5 and PM10.
+                    </p>
+
+                    <h4>Why is it used in TRINETRA?</h4>
+                    <p>
+                        It adds supplementary environmental
+                        and air-quality information to the
+                        monitoring system.
+                    </p>
+
+                    <h4>How does it work?</h4>
+                    <p>
+                        Particles pass through a sensing chamber
+                        where light scattering is measured.
+                        The sensor uses this information to
+                        estimate particulate concentrations.
+                    </p>
+
+                    <h4>Role in the system</h4>
+                    <p>
+                        Provides additional air-quality data.
+                        Particulate measurements are not a direct
+                        indicator of cyclone formation.
+                    </p>
+                </div>
+            </details>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- PROCESSING -->
+<section class="hardware-section" id="processor">
+
+    <div class="section-heading">
+        <span class="section-tag">02 — CENTRAL PROCESSING</span>
+        <h2>The Brain of <span>TRINETRA.</span></h2>
+    </div>
+
+    <div class="feature-panel">
+
+        <img src="../assets/images/esp32.jpg" alt="ESP32 DevKit">
+
+        <div>
+            <span class="component-label">MAIN PROCESSING UNIT</span>
+            <h3>ESP32 DevKit V1</h3>
+
+            <p>
+                The ESP32 acts as the central processing unit
+                of TRINETRA. It receives information from
+                connected sensors and coordinates the system's
+                processing and output operations.
+            </p>
+
+            <details>
+                <summary>Why is ESP32 used?</summary>
+                <div class="component-explanation">
+                    <h4>Built-in Connectivity</h4>
+                    <p>
+                        ESP32 includes built-in Wi-Fi and Bluetooth,
+                        reducing the need for separate wireless
+                        communication hardware for these connections.
+                    </p>
+
+                    <h4>Sensor Integration</h4>
+                    <p>
+                        Its GPIO pins and communication interfaces
+                        allow multiple sensors and modules to be
+                        connected.
+                    </p>
+
+                    <h4>Data Processing</h4>
+                    <p>
+                        It receives sensor readings, processes
+                        measurements and supports the configured
+                        risk-assessment logic.
+                    </p>
+
+                    <h4>System Coordination</h4>
+                    <p>
+                        It coordinates connected communication,
+                        display and alert modules according to
+                        the programmed system logic.
+                    </p>
+                </div>
+            </details>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- COMMUNICATION -->
+<section class="hardware-section" id="communication">
+
+    <div class="section-heading">
+        <span class="section-tag">03 — DATA TRANSMISSION</span>
+        <h2>Communication <span>Modules.</span></h2>
+        <p>
+            Communication modules help transfer monitoring
+            information and associate readings with time
+            and location where applicable.
+        </p>
+    </div>
+
+    <div class="component-grid">
+
+        <article class="component-card">
+            <img src="../assets/images/sim800l.jpg" alt="SIM800L GSM module">
+            <span class="component-label">CELLULAR COMMUNICATION</span>
+            <h3>SIM800L GSM/GPRS</h3>
+            <p>Supports cellular data communication and SMS-based notifications.</p>
+
+            <details>
+                <summary>Know More</summary>
+                <div class="component-explanation">
+                    <h4>Why is it used?</h4>
+                    <p>
+                        It provides an alternative communication
+                        method when a local Wi-Fi connection
+                        is unavailable.
+                    </p>
+
+                    <h4>How does it work?</h4>
+                    <p>
+                        The module uses a compatible SIM card
+                        and cellular network to send information
+                        through GSM/GPRS services.
+                    </p>
+
+                    <h4>Role in TRINETRA</h4>
+                    <p>
+                        Can support remote transmission of
+                        monitoring data and SMS alerts,
+                        subject to network coverage and
+                        module configuration.
+                    </p>
+                </div>
+            </details>
+        </article>
+
+
+        <article class="component-card">
+            <img src="../assets/images/ds3231.jpg" alt="DS3231 real time clock">
+            <span class="component-label">TIMEKEEPING</span>
+            <h3>DS3231 Real-Time Clock</h3>
+            <p>Maintains date and time information.</p>
+
+            <details>
+                <summary>Know More</summary>
+                <div class="component-explanation">
+                    <h4>Why is it used?</h4>
+                    <p>
+                        Sensor readings are more useful when
+                        they can be associated with the time
+                        at which they were recorded.
+                    </p>
+
+                    <h4>How does it work?</h4>
+                    <p>
+                        The DS3231 is a battery-backed real-time
+                        clock that maintains time even when
+                        the main power supply is interrupted.
+                    </p>
+
+                    <h4>Role in TRINETRA</h4>
+                    <p>
+                        Supports timestamping of readings
+                        and recorded events.
+                    </p>
+                </div>
+            </details>
+        </article>
+
+
+        <article class="component-card">
+            <img src="../assets/images/neogps.jpg" alt="NEO-6M GPS module">
+            <span class="component-label">LOCATION IDENTIFICATION</span>
+            <h3>NEO-6M GPS</h3>
+            <span class="component-status">MULTI-SITE OPTION</span>
+            <p>Provides geographical location coordinates.</p>
+
+            <details>
+                <summary>Know More</summary>
+                <div class="component-explanation">
+                    <h4>Why is it used?</h4>
+                    <p>
+                        Location information can help identify
+                        where a particular monitoring unit
+                        is deployed.
+                    </p>
+
+                    <h4>How does it work?</h4>
+                    <p>
+                        The GPS receiver processes signals from
+                        navigation satellites to determine
+                        geographical coordinates.
+                    </p>
+
+                    <h4>Role in TRINETRA</h4>
+                    <p>
+                        Can support location identification
+                        when multiple monitoring units are
+                        deployed. It is an optional component
+                        in the Alpha list.
+                    </p>
+                </div>
+            </details>
+        </article>
+
+    </div>
+
+    <p class="technical-note">
+        ESP32 also provides built-in Wi-Fi. SIM800L is an
+        additional cellular communication option, not a
+        replacement for the ESP32.
+    </p>
+</section>
+
+
+<!-- POWER -->
+<section class="hardware-section" id="power">
+
+    <div class="section-heading">
+        <span class="section-tag">04 — ENERGY MANAGEMENT</span>
+        <h2>Power <span>Supply System.</span></h2>
+    </div>
+
+    <div class="feature-panel">
+
+        <img src="../assets/images/solar.jpg" alt="Solar panel and battery">
+
+        <div>
+            <h3>Solar Panel & Rechargeable Battery</h3>
+
+            <p>
+                The proposed power system uses solar energy
+                to charge a rechargeable battery through
+                a solar charge controller. Stored energy
+                can supply the system when sunlight
+                is unavailable.
+            </p>
+
+            <details>
+                <summary>Explore the power system</summary>
+                <div class="component-explanation">
+
+                    <h4>Solar Panel</h4>
+                    <p>
+                        Converts sunlight into electrical energy
+                        for the system's power supply.
+                    </p>
+
+                    <h4>Solar Charge Controller</h4>
+                    <p>
+                        Regulates the charging process between
+                        the solar panel and rechargeable battery.
+                    </p>
+
+                    <h4>Rechargeable Battery</h4>
+                    <p>
+                        Stores electrical energy for use during
+                        nighttime or periods of insufficient sunlight.
+                        The detailed list proposes a 12V 7Ah SLA battery,
+                        depending on the final power design.
+                    </p>
+
+                    <h4>DC-DC Buck Converter</h4>
+                    <p>
+                        Steps down the supply voltage to suitable
+                        levels, such as 5V or 3.3V, for electronics.
+                    </p>
+
+                    <h4>Voltage Regulator</h4>
+                    <p>
+                        Helps provide a suitable regulated voltage
+                        for connected electronic components.
+                    </p>
+
+                    <h4>Protection Components</h4>
+                    <p>
+                        Fuses, switches, connectors and terminal
+                        blocks support safe power distribution
+                        and maintenance.
+                    </p>
+
+                </div>
+            </details>
+        </div>
+    </div>
+</section>
+
+
+<!-- ALERT SYSTEM -->
+<section class="hardware-section" id="alerts">
+
+    <div class="section-heading">
+        <span class="section-tag">05 — ALERT & RESPONSE</span>
+        <h2>Local Alert <span>System.</span></h2>
+        <p>
+            The alert system is designed to communicate
+            system status and assessed risk levels through
+            audible and visual indicators.
+        </p>
+    </div>
+
+    <div class="feature-panel">
+
+        <img src="../assets/images/lbs.jpg" alt="LCD display, LEDs and buzzer">
+
+        <div>
+            <h3>Buzzer, Siren, LEDs & Display</h3>
+
+            <p>
+                Local alert devices allow nearby people to
+                receive information without depending entirely
+                on a mobile phone or internet connection.
+            </p>
+
+            <details>
+                <summary>Explore the alert components</summary>
+                <div class="component-explanation">
+
+                    <h4>Piezo Buzzer</h4>
+                    <p>
+                        Produces a small audible signal for
+                        onboard alerts.
+                    </p>
+
+                    <h4>12V Siren / Horn</h4>
+                    <p>
+                        Provides a louder audible alert
+                        for outdoor environments.
+                    </p>
+
+                    <h4>Relay Module</h4>
+                    <p>
+                        Allows the low-power control signal
+                        from the ESP32 to operate a suitable
+                        higher-current device such as a siren.
+                    </p>
+
+                    <h4>LED Indicators</h4>
+                    <p>
+                        Red, yellow and green LEDs can represent
+                        different configured system status or
+                        demonstration risk levels.
+                    </p>
+
+                    <h4>LCD / OLED Display</h4>
+                    <p>
+                        Displays system information and risk
+                        status locally. The Alpha list includes
+                        16x2 or 20x4 LCD options and an
+                        SSD1306 OLED alternative.
+                    </p>
+
+                </div>
+            </details>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ENCLOSURE -->
+<section class="hardware-section" id="enclosure">
+
+    <div class="section-heading">
+        <span class="section-tag">06 — PHYSICAL PROTECTION</span>
+        <h2>Enclosure & <span>Mounting.</span></h2>
+    </div>
+
+    <div class="feature-panel">
+
+        <img src="../assets/images/water-level.jpg" alt="Outdoor monitoring equipment">
+
+        <div>
+            <h3>Weatherproof Housing & Mounting Hardware</h3>
+
+            <p>
+                TRINETRA is intended for outdoor environmental
+                monitoring. Its electronics and mounting
+                arrangement therefore require suitable
+                mechanical protection.
+            </p>
+
+            <details>
+                <summary>Explore supporting components</summary>
+                <div class="component-explanation">
+
+                    <h4>IP65 / IP67 Enclosure</h4>
+                    <p>
+                        A weather-resistant ABS or polycarbonate
+                        enclosure is specified to protect
+                        internal electronics against dust
+                        and water ingress.
+                    </p>
+
+                    <h4>Waterproof Cable Glands</h4>
+                    <p>
+                        Help seal cable entry points in
+                        the enclosure.
+                    </p>
+
+                    <h4>Mounting Brackets & Pole Clamp</h4>
+                    <p>
+                        Help secure the monitoring unit
+                        to a pole or suitable mounting surface.
+                    </p>
+
+                    <h4>Sensor Mast</h4>
+                    <p>
+                        A metal mast of approximately 1–1.5 metres
+                        is listed for mounting the anemometer
+                        and optional wind vane.
+                    </p>
+
+                    <h4>Guy Wires & Turnbuckles</h4>
+                    <p>
+                        Provide additional support to help
+                        stabilise the mast.
+                    </p>
+
+                    <h4>Silica Gel</h4>
+                    <p>
+                        Helps absorb moisture inside
+                        the enclosure.
+                    </p>
+
+                    <h4>Fasteners & Cable Management</h4>
+                    <p>
+                        Nuts, bolts, washers, standoffs,
+                        cable ties and clips help secure
+                        and organise the assembly.
+                    </p>
+
+                </div>
+            </details>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SUPPORTING HARDWARE -->
+<section class="hardware-section" id="supporting">
+
+    <div class="section-heading">
+        <span class="section-tag">07 — SUPPORTING HARDWARE</span>
+        <h2>Building the <span>System.</span></h2>
+        <p>
+            Additional materials and tools are required
+            for assembling, connecting, testing and
+            maintaining the hardware.
+        </p>
+    </div>
+
+    <div class="support-grid">
+
+        <div class="support-card">
+            <h3>Processing & Circuit Assembly</h3>
+            <p>
+                Breadboard, perfboard or general-purpose PCB,
+                jumper wires, ribbon cables, soldering wire,
+                flux paste and heat-shrink tubing.
+            </p>
+        </div>
+
+        <div class="support-card">
+            <h3>Electrical Connections</h3>
+            <p>
+                SIM card, GSM antenna, screw terminal blocks,
+                barrel jack connectors, power switch and
+                suitable wiring.
+            </p>
+        </div>
+
+        <div class="support-card">
+            <h3>Mechanical Assembly</h3>
+            <p>
+                M3 and M4 nuts, bolts, washers, screws,
+                standoffs, spacers, cable clips and
+                mounting accessories.
+            </p>
+        </div>
+
+        <div class="support-card">
+            <h3>Tools & Maintenance</h3>
+            <p>
+                Soldering iron, wire stripper, multimeter,
+                screwdriver set, hot glue gun and drill.
+            </p>
+        </div>
+
+        <div class="support-card">
+            <h3>Waterproofing & Insulation</h3>
+            <p>
+                Silicone sealant, electrical insulation
+                tape, double-sided mounting tape and
+                anti-static wrist strap.
+            </p>
+        </div>
+
+        <div class="support-card">
+            <h3>Optional Visual Monitoring</h3>
+            <p>
+                ESP32-CAM is proposed in the Alpha list
+                as an additional option for visual
+                observation of cloud cover and water levels.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- COST -->
+<section class="hardware-cost">
+
+    <span class="section-tag">PROJECT ESTIMATE</span>
+
+    <h2>Estimated Hardware Cost</h2>
+
+    <p class="cost-amount">₹7,000 – ₹8,000</p>
+
+    <p>
+        Estimated overall hardware budget from the
+        updated TRINETRA component list. Actual costs
+        may vary according to component selection,
+        supplier and availability.
+    </p>
+
+</section>
+
+
+<!-- DISCLAIMER -->
+<section class="hardware-disclaimer">
+    <strong>Technical note:</strong>
+    This page describes the proposed TRINETRA hardware
+    architecture based on the Alpha component list.
+    Optional and alternative components are identified
+    separately. Component descriptions do not establish
+    that every module has been installed, calibrated
+    or validated in a working prototype.
+</section>
+
+</main>
+
+
+<footer class="hardware-footer">
+    <a href="../index.html" class="hardware-logo-text">
+        TRINETRA<span>.</span>
+    </a>
+
+    <p>DETECT. PREDICT. PROTECT.</p>
+
+    <a href="../index.html">← Back to Homepage</a>
+
+    <p class="copyright">© 2026 TRINETRA | Academic Project</p>
+</footer>
+
+</body>
+</html>
