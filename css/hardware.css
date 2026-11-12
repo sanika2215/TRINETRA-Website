@@ -644,11 +644,3 @@ body {
         transition-duration: 0.01ms !important;
     }
 }
-/* Footer logo size */
-.footer-logo img {
-    width: 110px;
-    height: auto;
-    max-width: 100%;
-    object-fit: contain;
-    display: block;
-}
